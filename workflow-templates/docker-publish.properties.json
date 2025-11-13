@@ -1,0 +1,7 @@
+{
+  "name": "Docker Build and Publish",
+  "description": "Build and publish Docker images to GitHub Container Registry",
+  "iconName": "docker",
+  "categories": ["Docker", "CI/CD", "Deployment"],
+  "filePatterns": ["Dockerfile", "docker-compose.yml"]
+}

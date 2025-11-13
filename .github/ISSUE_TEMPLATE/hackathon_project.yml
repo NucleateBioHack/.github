@@ -1,0 +1,137 @@
+name: 🚀 Hackathon Project
+description: Register your Nucleate BioHack 2025 project
+title: "[Project]: "
+labels: ["hackathon-project", "biohack-2025"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Welcome to Nucleate BioHack 2025! 🧬🚀
+        
+        Use this template to register your hackathon project. This will help organize projects and facilitate collaboration.
+
+  - type: input
+    id: project-name
+    attributes:
+      label: Project Name
+      description: What's your project called?
+      placeholder: e.g., GenomeViz, ProteinPredictor, BioDataPipeline
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Project Description
+      description: Describe what your project does and the problem it solves
+      placeholder: Our project aims to...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Project Category
+      description: Which category best describes your project?
+      options:
+        - Computational Biology / Bioinformatics
+        - Genomics / Personalized Medicine
+        - Drug Discovery / Development
+        - Lab Automation / Data Analysis
+        - Synthetic Biology / Bioengineering
+        - Healthcare Analytics / ML/AI
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: tech-stack
+    attributes:
+      label: Technology Stack
+      description: What technologies, languages, and tools are you using?
+      placeholder: |
+        - Languages: Python, JavaScript, R
+        - Frameworks: React, Flask, Django
+        - Tools: BioPython, RDKit, PyTorch
+        - Databases: PostgreSQL, MongoDB
+    validations:
+      required: true
+
+  - type: textarea
+    id: team
+    attributes:
+      label: Team Members
+      description: List your team members and their GitHub usernames
+      placeholder: |
+        - @username1 - Role/Expertise
+        - @username2 - Role/Expertise
+        - @username3 - Role/Expertise
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: Repository Link
+      description: Link to your project repository (if created)
+      placeholder: https://github.com/NucleateBioHack/your-project
+    validations:
+      required: false
+
+  - type: textarea
+    id: goals
+    attributes:
+      label: Hackathon Goals
+      description: What do you hope to accomplish during the hackathon?
+      placeholder: |
+        - [ ] Set up project infrastructure
+        - [ ] Implement core features
+        - [ ] Create demo/visualization
+        - [ ] Prepare presentation
+    validations:
+      required: true
+
+  - type: textarea
+    id: data-sources
+    attributes:
+      label: Data Sources
+      description: What datasets or APIs will you be using?
+      placeholder: |
+        - NCBI GenBank
+        - UniProt
+        - PDB
+        - Custom datasets
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: looking-for
+    attributes:
+      label: Looking For
+      description: Are you looking for additional team members with specific skills?
+      options:
+        - label: Frontend Developer
+        - label: Backend Developer
+        - label: Data Scientist / ML Engineer
+        - label: Bioinformatician
+        - label: Domain Expert (Biology/Chemistry)
+        - label: UX/UI Designer
+        - label: DevOps Engineer
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Any other details, links to papers, inspiration, or context
+      placeholder: Our project is inspired by...
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      description: By submitting this issue, you agree to follow our [Code of Conduct](https://github.com/NucleateBioHack/.github/blob/main/CODE_OF_CONDUCT.md)
+      options:
+        - label: I agree to follow this project's Code of Conduct
+          required: true

@@ -1,0 +1,7 @@
+{
+  "name": "Python CI Workflow",
+  "description": "Continuous Integration workflow for Python projects with testing and linting",
+  "iconName": "python",
+  "categories": ["Python", "CI", "Testing"],
+  "filePatterns": ["requirements.txt", "setup.py", "pyproject.toml"]
+}
